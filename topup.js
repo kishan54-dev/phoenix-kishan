@@ -145,8 +145,6 @@ let resellerSystemEnabled = true;
 let resellerPausedAt = null;
 let wasReseller = false;
 
-let stockOut = false;
-
 async function loadResellerDiscount() {
 
   if (!session) {
